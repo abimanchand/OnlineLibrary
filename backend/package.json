@@ -1,0 +1,1 @@
+{"name":"library-backend","private":true,"type":"commonjs","scripts":{"start":"node Server.js"},"dependencies":{"cors":"^2.8.6","express":"^5.3.0","mongoose":"^9.13.6"}}
